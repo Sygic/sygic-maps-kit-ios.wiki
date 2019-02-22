@@ -1,1 +1,20 @@
-Browse Map Module, Hi!
+Before you start, please use [README][MapsKitREADME] to learn how to integrate this module into your project.
+
+## Browse Map - Default
+The most basic example. It shows the Browse Map module with zero lines of configuration.
+![BrowseMapDefault][BrowseMapDefault]
+
+### Code
+```
+// magic
+let browseMap = justWorkPlease()
+```
+
+[MapsKitREADME]: <https://github.com/Sygic/sygic-maps-kit-ios/tree/develop>
+[BrowseMapDefault]: <https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_default.png>
+[BrowseMapFull]: <https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_full.png>
+[BrowseMapTapHandling]: <https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_tapHandling.png>
+[BrowseMapAnnotations]: <https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_annotation.png>
+[BrowseMapSkins]: <https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_skins.png>
+[BrowseMapMarkers]: <https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_markers.png>
+[BrowseMapSelectionModes]: <https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_selections.png>
