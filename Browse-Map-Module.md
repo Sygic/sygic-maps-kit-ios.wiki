@@ -38,8 +38,12 @@ This sample allows you to handle taps to map on your own. Object needs to implem
 
 ### Code
 ```
-// magic
-let browseMap = justWorkPlease()
+let browseMap = SYMKBrowseMapViewController()
+browseMap.delegate = self
+
+func browseMapController(_ browseController: SYMKBrowseMapViewController, didSelect data: SYMKPoiDataProtocol) {
+    // Data
+}
 ```
 
 ### Sample
