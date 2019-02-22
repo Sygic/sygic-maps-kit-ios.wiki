@@ -75,7 +75,7 @@ func browseMapController(_ browseController: SYMKBrowseMapViewController, wantsV
    } else {
        annotationView = CustomAnnotationView() 
    }
-   annotationView.anchorPoint = CGPoint(x: 0.5, y: 1)
+   annotationView.anchorPoint = CGPoint(x: 0.5, y: 2)
    return annotationView
 }
 ```
@@ -90,28 +90,38 @@ This sample allows you to add custom views, annotations to map.
 <p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_skins.png" alt="Browse Map - Skins"></p>
 
 ### Code
-```
-// magic
-let browseMap = justWorkPlease()
+```swift
+SYUIColorSchemeManager.shared.currentColorPalette = CustomColorPallete()
+SYUIFontManager.shared.currentFontFamily = CustomFont()
+
+let browseMap = SYMKBrowseMapViewController()
+browseMap.mapSkin = .night
 ```
 
 ### Sample
-* [SOURCE CODE][]
+* [SOURCE CODE][SkinsSource]
 
 ## Browse Map - Markers
 
-This sample allows you to add custom views, annotations to map.
+This sample allows you to add custom views, annotations to the map.
 
 <p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_markers.png" alt="Browse Map - Markers"></p>
 
 ### Code
-```
-// magic
-let browseMap = justWorkPlease()
+```swift
+let browseMap = SYMKBrowseMapViewController()
+browseMap.mapSelectionMode = .markers
+browseMap.customMarkers = customMarkers()
+
+func customMarkers() -> [SYMKMapPin] {
+    let pin1 = SYMKMapPin(coordinate: SYGeoCoordinate(latitude: 48.147128, longitude: 17.103641)!, icon: SYUIIcon.android, color: .green)!
+    let pin2 = SYMKMapPin(coordinate: SYGeoCoordinate(latitude: 48.147128, longitude: 17.104651)!, icon: SYUIIcon.sygic, color: .red)!
+    return [pin1, pin2]
+}
 ```
 
 ### Sample
-* [SOURCE CODE][]
+* [SOURCE CODE][MarkersSource]
 
 ## Browse Map - Selection Modes
 
@@ -120,16 +130,23 @@ This sample allows you to add custom views, annotations to map.
 <p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_selections.png" alt="Browse Map - Selection Modes"></p>
 
 ### Code
+```swift
+let browseMap = SYMKBrowseMapViewController()
+browseMap.mapSelectionMode = .all
 ```
-// magic
-let browseMap = justWorkPlease()
-```
+Selection Modes
+* .none
+* .markers
+* .all
 
 ### Sample
-* [SOURCE CODE][]
+* [SOURCE CODE][SelectionsSource]
 
 
 
 [MapsKitREADME]: <https://github.com/Sygic/sygic-maps-kit-ios/tree/develop>
 [TapHandlingSource]: <https://github.com/Sygic/sygic-maps-kit-ios/blob/develop/Example/SygicMapsKit/Browse%20examples/TapHandling.swift>
 [AnnotationSource]: <https://github.com/Sygic/sygic-maps-kit-ios/blob/develop/Example/SygicMapsKit/Browse%20examples/CustomAnnotation.swift>
+[SkinsSource]: <https://github.com/Sygic/sygic-maps-kit-ios/blob/develop/Example/SygicMapsKit/Browse%20examples/Skins.swift>
+[MarkersSource]: <https://github.com/Sygic/sygic-maps-kit-ios/blob/develop/Example/SygicMapsKit/Browse%20examples/Markers.swift>
+[SelectionsSource]: <https://github.com/Sygic/sygic-maps-kit-ios/blob/develop/Example/SygicMapsKit/Browse%20examples/SelectionModes.swift>
