@@ -12,6 +12,41 @@ The most basic example. It shows the Browse Map module with zero lines of config
 let browseMap = justWorkPlease()
 ```
 
+### Sample
+* [SOURCE CODE][]
+
+## Browse Map - Full Configuration
+
+It shows the Browse Map module with all available configuration attributes.
+
+<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_full.png" alt="Browse Map - Default"></p>
+
+### Code
+```
+// magic
+let browseMap = justWorkPlease()
+```
+
+### Sample
+* [SOURCE CODE][]
+
+## Browse Map - Tap Handling
+
+This sample allows you to handle taps to map on your own. Object needs to implement `SYMKBrowseMapViewControllerDelegate` protocol, so be delegate of `SYMKBrowseMapViewController`.
+
+<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_full.png" alt="Browse Map - Default"></p>
+
+### Code
+```
+// magic
+let browseMap = justWorkPlease()
+```
+
+### Sample
+* [SOURCE CODE][]
+
+
+
 [MapsKitREADME]: <https://github.com/Sygic/sygic-maps-kit-ios/tree/develop>
 [BrowseMapFull]: <https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_full.png>
 [BrowseMapTapHandling]: <https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_tapHandling.png>
