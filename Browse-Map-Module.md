@@ -4,7 +4,7 @@ Before you start, please use [README][MapsKitREADME] to learn how to integrate t
 
 The most basic example. It shows the Browse Map module with zero lines of configuration.
 
-<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_default.png" alt="Browse Map - Default"></p>
+<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_default.gif" alt="Browse Map - Default"></p>
 
 ### Code
 ```swift
@@ -15,7 +15,7 @@ let browseMap = SYMKBrowseMapViewController()
 
 It shows the Browse Map module with all available configuration attributes.
 
-<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_full.png" alt="Browse Map - Full Configuration"></p>
+<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_full.gif" alt="Browse Map - Full Configuration"></p>
 
 ### Code
 ```swift
