@@ -85,7 +85,7 @@ func browseMapController(_ browseController: SYMKBrowseMapViewController, wantsV
 
 ## Browse Map - Skins
 
-This sample allows you to add custom views, annotations to map.
+In this sample, you can see custom color palettes and custom fonts for UI elements. You can set skin for map also.
 
 <p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_skins.png" alt="Browse Map - Skins"></p>
 
@@ -103,7 +103,7 @@ browseMap.mapSkin = .night
 
 ## Browse Map - Markers
 
-This sample allows you to add custom views, annotations to the map.
+This sample allows you to add own Marker(s) to the map.
 
 <p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_markers.png" alt="Browse Map - Markers"></p>
 
@@ -125,7 +125,7 @@ func customMarkers() -> [SYMKMapPin] {
 
 ## Browse Map - Selection Modes
 
-This sample allows you to add custom views, annotations to map.
+This sample interactively demonstrates all available map selection modes. It means, what type of object is possible to tap on.
 
 <p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_selections.png" alt="Browse Map - Selection Modes"></p>
 
