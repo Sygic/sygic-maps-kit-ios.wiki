@@ -55,7 +55,7 @@ func browseMapController(_ browseController: SYMKBrowseMapViewController, didSel
 
 This sample allows you to add custom views, annotations to the map.
 
-<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_annotation.gif" alt="Browse Map - Annotations"></p>
+<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_annotation.png" alt="Browse Map - Annotations"></p>
 
 ### Code
 ```swift
