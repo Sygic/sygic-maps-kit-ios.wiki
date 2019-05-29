@@ -23,6 +23,9 @@ browseMap.setupActionButton(with: nil, icon: SYUIIcon.search) { [unowned self] i
 presentModule(browseMap)
 ```
 
+### Sample
+* [SOURCE CODE][BrowseMapSearch]
+
 ## Search Results on Map
 
 // .gif
@@ -44,6 +47,9 @@ func searchController(_ searchController: SYMKSearchViewController, didSearched 
 }
 ```
 
+### Sample
+* [SOURCE CODE][BrowseMapSearchResults]
+
 ## Prefill Search
 
 // .gif
@@ -54,3 +60,7 @@ let searchModule = SYMKSearchViewController()
 searchModule.searchCoordinates = SYGeoCoordinate(latitude: 48.147128, longitude: 17.103641)!
 searchModule.prefillSearch(with: "Sygic")
 ```
+
+
+[BrowseMapSearch]: <https://github.com/Sygic/sygic-maps-kit-ios/blob/develop/Example/SygicMapsKit/Search%20examples/BrowseMapWithSearch.swift>
+[BrowseMapSearchResults]: <https://github.com/Sygic/sygic-maps-kit-ios/blob/develop/Example/SygicMapsKit/Search%20examples/BrowseMapWithSearchResults.swift>
