@@ -11,6 +11,8 @@ let search = SYMKSearchViewController()
 
 ## Browse Map with Search
 
+In this sample, browse module has a custom action button with a search icon. The search module is presented after a tap on the search button.
+
 // .gif
 
 ### Code
@@ -27,6 +29,8 @@ presentModule(browseMap)
 * [SOURCE CODE][BrowseMapSearch]
 
 ## Search Results on Map
+
+This sample shows search results on the map as pins.
 
 // .gif
 
@@ -45,6 +49,10 @@ presentModule(browseMap)
 func searchController(_ searchController: SYMKSearchViewController, didSearched results: [SYSearchResult]) {
     // handle search results
 }
+
+func searchController(_ searchController: SYMKSearchViewController, willShowMessageFor searchState: SYRequestResultState) -> String? {
+    // handle error search states
+}
 ```
 
 ### Sample
@@ -52,12 +60,15 @@ func searchController(_ searchController: SYMKSearchViewController, didSearched 
 
 ## Prefill Search
 
+This sample shows all possible inputs for the search module. You can set search coordinates, a maximum number of results and you can prefill search with some text.
+
 // .gif
 
 ### Code
 ```swift
 let searchModule = SYMKSearchViewController()
 searchModule.searchCoordinates = SYGeoCoordinate(latitude: 48.147128, longitude: 17.103641)!
+searchModule.maxResultsCount = 5
 searchModule.prefillSearch(with: "Sygic")
 ```
 
