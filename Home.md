@@ -4,9 +4,11 @@ Powerful open-source library based on [Sygic Maps SDK][SygicMapsSDK] which can b
 
 ## Modules
 * [BrowseMap][BrowseMapWiki]
+* [Search][SearchWiki]
 
 
 
 [SygicMapsKitGithub]: <https://github.com/Sygic/sygic-maps-kit-ios>
 [SygicMapsSDK]: <https://www.sygic.com/enterprise/maps-navigation-sdk-api-developers>
 [BrowseMapWiki]: <https://github.com/Sygic/sygic-maps-kit-ios/wiki/Browse-Map-Module>
+[SearchWiki]: <https://github.com/Sygic/sygic-maps-kit-ios/wiki/Search-Module>
