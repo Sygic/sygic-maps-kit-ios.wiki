@@ -1,4 +1,4 @@
-Before you start, please use [README][MapsKitREADME] to learn how to integrate this module into your project.
+Before you start, please use [README][MapsKitREADME] to learn how to integrate modules into your project.
 
 ## Browse Map - Default
 
