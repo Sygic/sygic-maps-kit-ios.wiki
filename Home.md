@@ -1,6 +1,6 @@
 Welcome to the [SygicMapsKit iOS][SygicMapsKitGithub] wiki!
 
-This project is a powerful open-source library based on [Sygic Maps SDK][SygicMapsSDK] which can be used to display rich map content and interact with it. Each component is divided into an independent module.
+Powerful open-source library based on [Sygic Maps SDK][SygicMapsSDK] which can be used to display rich map content and interact with it. Each component is divided into an independent module.
 
 ## Modules
 * [BrowseMap][BrowseMapWiki]
