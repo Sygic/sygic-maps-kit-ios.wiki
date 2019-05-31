@@ -2,7 +2,7 @@
 
 The most basic example. It shows the Search module with zero lines of configuration.
 
-// .gif
+<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/Search_default.gif" alt="Browse Map - Default"></p>
 
 ### Code
 ```swift
