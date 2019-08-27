@@ -4,6 +4,7 @@ Before you start, please use [README][MapsKitREADME] to learn how to integrate m
 
 The most basic example. It shows the Browse Map module with zero lines of configuration.
 
+[[/assets/BrowseMap_default.gif|ALT TEXT]]
 <p align="center"><img src="/assets/BrowseMap_default.gif" alt="Browse Map - Default"></p>
 
 ### Code
