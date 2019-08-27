@@ -4,7 +4,7 @@ Before you start, please use [README][MapsKitREADME] to learn how to integrate m
 
 The most basic example. It shows the Browse Map module with zero lines of configuration.
 
-<p align="center"><img src="/assets/BrowseMap_default.gif" alt="Browse Map - Default"></p>
+<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_default.gif" alt="Browse Map - Default"></p>
 
 ### Code
 ```swift
@@ -15,7 +15,7 @@ let browseMap = SYMKBrowseMapViewController()
 
 It shows the Browse Map module with all available configuration attributes.
 
-<p align="center"><img src="/assets/BrowseMap_full.gif" alt="Browse Map - Full Configuration"></p>
+<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_full.gif" alt="Browse Map - Full Configuration"></p>
 
 ### Code
 ```swift
@@ -34,7 +34,7 @@ browseMap.mapState.zoom = 16
 
 This sample allows you to handle taps to map on your own. Object needs to implement `SYMKBrowseMapViewControllerDelegate` protocol, so be delegate of `SYMKBrowseMapViewController`.
 
-<p align="center"><img src="/assets/BrowseMap_tapHandling.gif" alt="Browse Map - Tap Handling"></p>
+<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_tapHandling.gif" alt="Browse Map - Tap Handling"></p>
 
 ### Code
 ```swift
@@ -55,7 +55,7 @@ func browseMapController(_ browseController: SYMKBrowseMapViewController, didSel
 
 This sample allows you to add custom views, annotations to the map.
 
-<p align="center"><img src="/assets/BrowseMap_annotation.png" alt="Browse Map - Annotations"></p>
+<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_annotation.png" alt="Browse Map - Annotations"></p>
 
 ### Code
 ```swift
@@ -73,7 +73,7 @@ func browseMapController(_ browseController: SYMKBrowseMapViewController, wantsV
    if let dequeueView = browseController.dequeueReusableAnnotation(for: "reuseIdentifier") {
        annotationView = dequeueView
    } else {
-       annotationView = CustomAnnotationView()
+       annotationView = CustomAnnotationView() 
    }
    annotationView.anchorPoint = CGPoint(x: 0.5, y: 2)
    return annotationView
@@ -87,7 +87,7 @@ func browseMapController(_ browseController: SYMKBrowseMapViewController, wantsV
 
 In this sample, you can see custom color palettes and custom fonts for UI elements. You can set skin for map also.
 
-<p align="center"><img src="/assets/BrowseMap_skins.gif" alt="Browse Map - Skins"></p>
+<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_skins.gif" alt="Browse Map - Skins"></p>
 
 ### Code
 ```swift
@@ -105,7 +105,7 @@ browseMap.mapSkin = .night
 
 This sample allows you to add own Marker(s) to the map.
 
-<p align="center"><img src="/assets/BrowseMap_markers.gif" alt="Browse Map - Markers"></p>
+<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_markers.gif" alt="Browse Map - Markers"></p>
 
 ### Code
 ```swift
@@ -127,7 +127,7 @@ func customMarkers() -> [SYMKMapPin] {
 
 This sample interactively demonstrates all available map selection modes. It means, what type of object is possible to tap on.
 
-<p align="center"><img src="/assets/BrowseMap_selections.gif" alt="Browse Map - Selection Modes"></p>
+<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_selections.gif" alt="Browse Map - Selection Modes"></p>
 
 ### Code
 ```swift
