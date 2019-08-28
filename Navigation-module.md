@@ -3,7 +3,6 @@ Before you start, please use [README][MapsKitREADME] to learn how to integrate m
 ## Navigation demo
 
 Example with predefined route and preview mode enabled.
-
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/Sygic/sygic-maps-kit-ios/assets/nabigationDemo.gif" alt="Preview"></p>
 
 It's possible to initiate and present empty navigation controller without route and start navigating after.
@@ -24,19 +23,20 @@ let navigation = SYMKNavigationViewController(with: existingRoute)
 ### Sample
 * [SOURCE CODE][DemoPreviewSource]
 
+
 ## Navigation from current location
 
 Example tries to compute route from your current location to predefined destination in Rome and start navigating. In this case, preview mode is disabled.
-<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_skins.gif" alt="Browse Map - Skins"></p>
 
 ### Sample
 * [SOURCE CODE][CurrentLocationSource]
+
 
 ## Navigation instructions type
 
 This sample interactively demonstrates all available instructions types. You can choose between simple direction or more complex signpost type or turn instructions off completely by selecting none.
 
-<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_selections.gif" alt="Browse Map - Selection Modes"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/Sygic/sygic-maps-kit-ios/assets/directions.gif" alt="Preview"></p>
 
 ### Code
 ```swift
@@ -52,7 +52,24 @@ Instruction types
 * [SOURCE CODE][InstructionsTypeSource]
 
 
+## Custom infobar buttons
 
-[DemoPreviewSource]: <https://github.com/Sygic/sygic-maps-kit-ios/tree/develop>
-[CurrentLocationSource]: <https://github.com/Sygic/sygic-maps-kit-ios/blob/develop/Example/SygicMapsKit/Browse%20examples/TapHandling.swift>
-[InstructionsTypeSource]: <>
+Example how to change predefined buttons inside infobar.
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/Sygic/sygic-maps-kit-ios/assets/infobarButtons.gif" alt="Preview"></p>
+
+### Code
+```swift
+let superCustomButton = SYUIActionButton()
+// any button customizations
+...
+let navigation = SYMKNavigationViewController()
+navigation.leftInfobarButton = superCustomButton
+```
+
+### Sample
+* [SOURCE CODE][InfobarButtonsSource]
+
+[DemoPreviewSource]: <https://github.com/Sygic/sygic-maps-kit-ios/blob/develop/Example/SygicMapsKit/Navigation%20examples/NavigationExampleViewController.swift>
+[CurrentLocationSource]: <https://github.com/Sygic/sygic-maps-kit-ios/blob/develop/Example/SygicMapsKit/Navigation%20examples/CurrentLocationNavigationExampleViewController.swift>
+[InstructionsTypeSource]: <https://github.com/Sygic/sygic-maps-kit-ios/blob/develop/Example/SygicMapsKit/Navigation%20examples/NavigationSignpostsExampleViewController.swift>
+[InfobarButtonsSource]: <https://github.com/Sygic/sygic-maps-kit-ios/blob/develop/Example/SygicMapsKit/Navigation%20examples/NavigationButtonsExampleViewController.swift>
