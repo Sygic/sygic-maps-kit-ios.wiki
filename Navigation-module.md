@@ -4,7 +4,7 @@ Before you start, please use [README][MapsKitREADME] to learn how to integrate m
 
 Example with predefined route and preview mode enabled.
 
-<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/BrowseMap_default.gif" alt="Browse Map - Default"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/Sygic/sygic-maps-kit-ios/assets/navigationDemo.gif" alt="Preview"></p>
 
 It's possible to initiate and present empty navigation controller without route and start navigating after.
 ### Code
