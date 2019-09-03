@@ -2,7 +2,7 @@
 
 The most basic example. It shows the Search module with zero lines of configuration.
 
-<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/Search_default.gif" alt="Search - Default"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/Sygic/sygic-maps-kit-ios/assets/Search_default.gif" alt="Search - Default"></p>
 
 ### Code
 ```swift
@@ -13,7 +13,7 @@ let search = SYMKSearchViewController()
 
 In this sample, browse module has a custom action button with a search icon. The search module is presented after a tap on the search button.
 
-<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/Search_browsemap.gif" alt="Search - with Browse Map"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/Sygic/sygic-maps-kit-ios/assets/Search_browsemap.gif" alt="Search - with Browse Map"></p>
 
 ### Code
 ```swift
@@ -32,7 +32,7 @@ presentModule(browseMap)
 
 This sample shows search results on the map as pins.
 
-<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/Search_resultsonmap.gif" alt="Search - results on map"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/Sygic/sygic-maps-kit-ios/assets/Search_resultsonmap.gif" alt="Search - results on map"></p>
 
 ### Code
 ```swift
@@ -62,7 +62,7 @@ func searchController(_ searchController: SYMKSearchViewController, willShowMess
 
 This sample shows all possible inputs for the search module. You can set search coordinates, a maximum number of results and you can prefill search with some text.
 
-<p align="center"><img src="https://github.com/Sygic/sygic-maps-kit-ios/raw/develop/Assets/wiki/Search_prefill.gif" alt="Search - prefill"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/Sygic/sygic-maps-kit-ios/assets/Search_prefill.gif" alt="Search - prefill"></p>
 
 ### Code
 ```swift
