@@ -1,4 +1,34 @@
 Before you start, please use [README][MapsKitREADME] to learn how to integrate modules into your project.
+***
+_Browse map module_ offers you a whole world map. It's possible to interact with the map with multiple gestures. You can also tap to some specific point, which shows a bottom sheet with information about the place. You can override default behaviors and implement own logic of process taps for example. Choose online or offline maps in `SYMKSdkManager`. For using offline mode, maps must be downloaded ([example code][ManageMapsSource]).
+
+Inputs and outputs of the module serve as quick look for possibilities you can do with the module. For more information look at code and its documentation.
+
+### Inputs
+
+`useCompass: Bool` - compass shows the north and can be tapped to set the camera on the north  
+`useZoomControl: Bool` - zoom controls can zoom in and zoom out the camera or switch 2D/3D tilt  
+`useRecenterButton: Bool` - button to recenter camera to current position  
+`bounceDefaultPoiDetailFirstTime: Bool` - bounce animation for first time showing bottom sheet   
+`showUserLocation: Bool` - user location showed on the map as an arrow  
+`mapSelectionMode: Enum (.none, .markers, .all)` - what objects on the map are tappable  
+`customMarkers: [SYMapMarker]?` - all custom markers showed on the map
+
+### Outputs
+
+`browseMapControllerShouldPresentDefaultPoiDetail(_ browseController: SYMKBrowseMapViewController) -> Bool`  
+Whether show or not default bottom sheet with information about place when tapped to map
+
+`browseMapControllerShouldAddMarkerOnTap(_ browseController: SYMKBrowseMapViewController, location: SYGeoCoordinate) -> SYMapMarker?`  
+After tap to map, default marker is showed. You can override this market with custom map marker or return nil for none marker
+
+`browseMapController(_ browseController: SYMKBrowseMapViewController, didSelect data: SYMKPoiDataProtocol)`  
+Delegate receives data about (point of interest) that was selected on map.
+
+`browseMapControllerDidTapOnMap(_ browseController: SYMKBrowseMapViewController, selectionType: SYMKSelectionType, location: SYGeoCoordinate) -> Bool`  
+In online maps, it can take some time while data will come to the delegate method. This method is called right after tap to map is made. You can also use this method to remove previous markers etc.
+
+# Examples
 
 ## Browse Map - Default
 
@@ -85,7 +115,7 @@ func browseMapController(_ browseController: SYMKBrowseMapViewController, wantsV
 
 ## Browse Map - Skins
 
-In this sample, you can see custom color palettes and custom fonts for UI elements. You can set skin for map also.
+In this sample, you can see custom color palettes and custom fonts for UI elements. You can set the skin for the map also.
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/Sygic/sygic-maps-kit-ios/assets/BrowseMap_skins.gif" alt="Browse Map - Skins"></p>
 
@@ -150,3 +180,4 @@ Selection Modes
 [SkinsSource]: <https://github.com/Sygic/sygic-maps-kit-ios/blob/develop/Example/SygicMapsKit/Browse%20examples/Skins.swift>
 [MarkersSource]: <https://github.com/Sygic/sygic-maps-kit-ios/blob/develop/Example/SygicMapsKit/Browse%20examples/Markers.swift>
 [SelectionsSource]: <https://github.com/Sygic/sygic-maps-kit-ios/blob/develop/Example/SygicMapsKit/Browse%20examples/SelectionModes.swift>
+[ManageMapsSource]: <https://github.com/Sygic/sygic-maps-kit-ios/blob/develop/Example/SygicMapsKit/Other%20examples/Manage%20maps/ManageMapsExample.swift>
