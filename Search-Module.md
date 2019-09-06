@@ -1,3 +1,25 @@
+_Search module_ offers you full text searching for points of interests, cities, streets etc. You can specify location at where places want to be found or maximum limit of results.
+
+Inputs and outputs of the module serve as quick look for possibilities you can do with the module. For more information look at code and its documentation.
+
+### Inputs
+
+`searchLocation: SYGeoCoordinate?` - GPS location in what location is searching. If the location is set to nil, it will search around the user GPS position  
+`maxResultsCount: UInt` - maximum limit of results search will return  
+
+### Outputs
+
+`searchController(_ searchController: SYMKSearchViewController, didSearched results: [SYSearchResult])`  
+Array of results search returned based on given query
+
+`searchControllerDidCancel(_ searchController: SYMKSearchViewController)`  
+Delegate receives information, that user did cancel action
+
+`searchController(_ searchController: SYMKSearchViewController, willShowMessageFor searchError: Error) -> String?`  
+Define own error messages for specific errors
+
+# Examples
+
 ## Search - Default
 
 The most basic example. It shows the Search module with zero lines of configuration.
