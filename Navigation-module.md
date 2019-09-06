@@ -1,4 +1,42 @@
-Before you start, please use [README][MapsKitREADME] to learn how to integrate modules into your project.
+_Navigation module_ offers you navigating from point A to point B. You must calculate route and then you can navigate on that route. The module provides current speed, speed limits, signposts, lane assistance, etc.
+
+Inputs and outputs of the module serve as quick look for possibilities you can do with the module. For more information look at code and its documentation.
+
+### Inputs
+
+`route: SYRoute?` - route you are navigate on, if it's nil, you just drive without the road  
+`preview: Bool` - with preview on, navigation is simulated  
+`useLaneAssist: Bool` - simulates road lanes to help driver stay on correct side of the road  
+`useCurrentSpeed: Bool` - shows current speed of vehicle  
+`useSpeedLimit: Bool` - shows speed limits on roads if available  
+`useInfobar: Bool` - shows infobar with custom information, for example ETA, time, etc.  
+`leftInfobarButton: SYUIActionButton?` - left button in infobar  
+`rightInfobarButton: SYUIActionButton?` - right button in infobar  
+`instructionsType: Enum (.direction, .signpost, .none)` - type of view for instructions, `.direction` shows direction arrow, distance, street name and `.signpost` also simulates signposts on the road  
+`units: Enum (.kilometers, .milesFeet, .milesYards)` - units used in current speed etc.  
+`audioEnabled: Bool` - audio instructions  
+
+### Outputs
+
+`navigationController(_ controller: SYMKNavigationViewController, didUpdate mapState: SYMKMapState)`    
+Calls every time map state is updated
+
+`navigationController(_ controller: SYMKNavigationViewController, didStartNavigatingWith mapRoute: SYMapRoute)`  
+Navigation start event
+
+`navigationControllerDidStopNavigating(_ controller: SYMKNavigationViewController)`  
+Navigation stop event
+
+`navigationController(_ controller: SYMKNavigationViewController, didFindBetterRoute route: SYAlternativeRoute)`  
+Better alternative route was found
+
+`navigationController(_ controller: SYMKNavigationViewController, didPassWaypoint: SYWaypoint, at index: UInt)`  
+If route contains waypoints, this is called after passing some.
+
+`navigationControllerDidReachFinish(_ controller: SYMKNavigationViewController)`  
+Navigation reached finish
+
+# Examples
 
 ## Navigation demo
 
