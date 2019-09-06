@@ -1,6 +1,6 @@
 Before you start, please use [README][MapsKitREADME] to learn how to integrate modules into your project.
 ***
-_Browse map module_ offers you a whole world map. It's possible to interact with the map with multiple gestures. You can also tap to some specific point, which shows a bottom sheet with information about the place. You can override default behaviors and implement own logic of process taps for example. Choose online or offline maps in `SYMKSdkManager`. For using offline mode, maps must be downloaded ([example code][ManageMapsSource]).
+_Browse map module_ offers you a whole world map. It's possible to interact with the map with multiple gestures. You can also tap at some specific point, which shows a bottom sheet with information about the place. You can override default behaviors and implement own logic of handle taps for example. Choose online or offline maps in `SYMKSdkManager`. For using offline mode, maps must be downloaded ([example code][ManageMapsSource]).
 
 Inputs and outputs of the module serve as quick look for possibilities you can do with the module. For more information look at code and its documentation.
 
